@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Jeu</title>
+</head>
+<body>
+    <h1>Score : <span id="score">0</span></h1>
+    <button onclick="gagnerPoint()">Clique-moi !</button>
+
+    <script>
+        let score = 0;
+
+        function gagnerPoint() {
+            score++;
+            document.getElementById("score").textContent = score;
+        }
+    </script>
+</body>
+</html>
